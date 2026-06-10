@@ -1,0 +1,159 @@
+# =========================================
+# Exercício 1 – Saudação
+# =========================================
+
+def saudacao():
+    print("Olá, mundo!")
+
+saudacao()
+
+
+# =========================================
+# Exercício 2 – Nome do usuário
+# =========================================
+
+def mostrar_nome(nome):
+    print("Olá", nome)
+
+mostrar_nome("João")
+
+
+# =========================================
+# Exercício 3 – Soma
+# =========================================
+
+def soma(a, b):
+    return a + b
+
+resultado = soma(10, 5)
+print(resultado)
+
+
+# =========================================
+# Exercício 4 – Maior número
+# =========================================
+
+def maior_numero(a, b):
+    if a > b:
+        return a
+    else:
+        return b
+
+print(maior_numero(8, 3))
+
+
+# =========================================
+# Exercício 5 – Número par
+# =========================================
+
+def verificar_par(numero):
+    if numero % 2 == 0:
+        return "Par"
+    else:
+        return "Ímpar"
+
+print(verificar_par(10))
+print(verificar_par(7))
+
+
+# =========================================
+# Exercício 6 – Média
+# =========================================
+
+def media(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+
+print(media(7, 8, 9))
+
+
+# =========================================
+# Exercício 7 – Tabuada
+# =========================================
+
+def tabuada(numero):
+    i = 1
+
+    while i <= 10:
+        print(numero, "x", i, "=", numero * i)
+        i += 1
+
+tabuada(5)
+
+
+# =========================================
+# Exercício 8 – Fatorial
+# =========================================
+
+def fatorial(numero):
+    resultado = 1
+
+    while numero > 1:
+        resultado *= numero
+        numero -= 1
+
+    return resultado
+
+print(fatorial(5))
+
+
+# =========================================
+# Exercício 9 – Contador de vogais
+# =========================================
+
+def contar_vogais(palavra):
+    vogais = "aeiouAEIOU"
+    contador = 0
+
+    for letra in palavra:
+        if letra in vogais:
+            contador += 1
+
+    return contador
+
+print(contar_vogais("Python"))
+
+
+# =========================================
+# Exercício 10 – Calculadora
+# =========================================
+
+def soma(a, b):
+    return a + b
+
+def subtracao(a, b):
+    return a - b
+
+def multiplicacao(a, b):
+    return a * b
+
+def divisao(a, b):
+    if b != 0:
+        return a / b
+    else:
+        return "Não é possível dividir por zero"
+
+
+print("1 - Soma")
+print("2 - Subtração")
+print("3 - Multiplicação")
+print("4 - Divisão")
+
+opcao = int(input("Escolha uma opção: "))
+
+n1 = float(input("Digite o primeiro número: "))
+n2 = float(input("Digite o segundo número: "))
+
+if opcao == 1:
+    print("Resultado:", soma(n1, n2))
+
+elif opcao == 2:
+    print("Resultado:", subtracao(n1, n2))
+
+elif opcao == 3:
+    print("Resultado:", multiplicacao(n1, n2))
+
+elif opcao == 4:
+    print("Resultado:", divisao(n1, n2))
+
+else:
+    print("Opção inválida")

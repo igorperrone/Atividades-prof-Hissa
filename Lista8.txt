@@ -1,0 +1,246 @@
+Parte 1 – Vetores (Listas)
+
+#   Média de notas
+quantidade = int(input("Quantidade de notas: "))
+
+notas = []
+
+for i in range(quantidade):
+    nota = float(input(f"Digite a nota {i+1}: "))
+    notas.append(nota)
+
+media = sum(notas) / quantidade
+
+print("Média:", media)
+
+#   Maior e menor valor
+quantidade = int(input("Quantos números deseja digitar? "))
+
+numeros = []
+
+for i in range(quantidade):
+    valor = int(input(f"Digite o número {i+1}: "))
+    numeros.append(valor)
+
+print("Maior valor:", max(numeros))
+print("Menor valor:", min(numeros))
+
+#   Contagem de pares e ímpares
+quantidade = int(input("Quantos números deseja digitar? "))
+
+numeros = []
+pares = 0
+impares = 0
+
+for i in range(quantidade):
+    valor = int(input(f"Digite o número {i+1}: "))
+    numeros.append(valor)
+
+for numero in numeros:
+    if numero % 2 == 0:
+        pares += 1
+    else:
+        impares += 1
+
+print("Quantidade de pares:", pares)
+print("Quantidade de ímpares:", impares)
+
+#   Soma de elementos
+numeros = []
+
+while True:
+    valor = int(input("Digite um número (0 para sair): "))
+
+    if valor == 0:
+        break
+
+    numeros.append(valor)
+
+print("Soma dos elementos:", sum(numeros))
+
+#   Busca em vetor
+quantidade = int(input("Quantos números deseja digitar? "))
+
+numeros = []
+
+for i in range(quantidade):
+    valor = int(input(f"Digite o número {i+1}: "))
+    numeros.append(valor)
+
+busca = int(input("Digite o número para busca: "))
+
+if busca in numeros:
+    print("Número encontrado no vetor.")
+else:
+    print("Número não encontrado.")
+
+#   Lista de nomes
+nomes = []
+
+for i in range(5):
+    nome = input(f"Digite o nome {i+1}: ")
+    nomes.append(nome)
+
+print("Todos os nomes:")
+for nome in nomes:
+    print(nome)
+
+print("Primeiro nome:", nomes[0])
+print("Último nome:", nomes[-1])
+
+
+Parte 2 – Vetores com contexto
+
+#   Sistema de alunos
+quantidade = int(input("Quantidade de alunos: "))
+
+nomes = []
+ras = []
+notas = []
+
+for i in range(quantidade):
+    nome = input("Nome: ")
+    ra = input("RA: ")
+    nota = float(input("Nota: "))
+
+    nomes.append(nome)
+    ras.append(ra)
+    notas.append(nota)
+
+media = sum(notas) / quantidade
+
+print("\nMédia da turma:", media)
+
+for i in range(quantidade):
+
+    if notas[i] >= 7:
+        situacao = "Aprovado"
+    else:
+        situacao = "Reprovado"
+
+    print("\nAluno:", nomes[i])
+    print("RA:", ras[i])
+    print("Nota:", notas[i])
+    print("Situação:", situacao)
+
+#   Controle financeiro semanal
+dias = [
+    "Segunda",
+    "Terça",
+    "Quarta",
+    "Quinta",
+    "Sexta",
+    "Sábado",
+    "Domingo"
+]
+
+gastos = []
+
+for dia in dias:
+    valor = float(input(f"Gasto de {dia}: R$ "))
+    gastos.append(valor)
+
+total = sum(gastos)
+media = total / 7
+maior = max(gastos)
+
+indice = gastos.index(maior)
+
+print("\nTotal gasto:", total)
+print("Média por dia:", media)
+print("Maior gasto:", maior)
+print("Dia do maior gasto:", dias[indice])
+
+#   Sistema de votação
+votos = []
+
+while True:
+    voto = input("Vote em A, B ou C (fim para encerrar): ").upper()
+
+    if voto == "FIM":
+        break
+
+    if voto in ["A", "B", "C"]:
+        votos.append(voto)
+    else:
+        print("Voto inválido.")
+
+print("\nResultado da votação:")
+
+print("Votos em A:", votos.count("A"))
+print("Votos em B:", votos.count("B"))
+print("Votos em C:", votos.count("C"))
+
+print("Total geral:", len(votos))
+
+
+Parte 3 – Matrizes
+
+#   Leitura de matriz 3x3
+matriz = []
+
+for linha in range(3):
+
+    linha_matriz = []
+
+    for coluna in range(3):
+        valor = int(input(f"Digite o valor [{linha}][{coluna}]: "))
+        linha_matriz.append(valor)
+
+    matriz.append(linha_matriz)
+
+print("\nMatriz 3x3:")
+
+for linha in matriz:
+    print(linha)
+
+#   Análise completa de matriz
+matriz = []
+
+for linha in range(3):
+
+    linha_matriz = []
+
+    for coluna in range(3):
+        valor = int(input(f"Digite o valor [{linha}][{coluna}]: "))
+        linha_matriz.append(valor)
+
+    matriz.append(linha_matriz)
+
+# Soma total
+soma_total = 0
+
+for linha in matriz:
+    soma_total += sum(linha)
+
+print("\nSoma total:", soma_total)
+
+# Soma das linhas
+for i in range(3):
+    print(f"Soma da linha {i}:", sum(matriz[i]))
+
+# Soma das colunas
+for coluna in range(3):
+
+    soma_coluna = 0
+
+    for linha in range(3):
+        soma_coluna += matriz[linha][coluna]
+
+    print(f"Soma da coluna {coluna}:", soma_coluna)
+
+# Diagonal principal
+print("\nDiagonal principal:")
+
+for i in range(3):
+    print(matriz[i][i])
+
+# Maior valor
+maior = matriz[0][0]
+
+for linha in matriz:
+    for valor in linha:
+        if valor > maior:
+            maior = valor
+
+print("\nMaior valor da matriz:", maior)

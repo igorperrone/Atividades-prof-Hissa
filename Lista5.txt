@@ -1,0 +1,153 @@
+# 1 – Contagem simples
+n = int(input("Digite um número: "))
+for i in range(1, n + 1):
+    print(i)
+
+# 2 – Soma acumulada
+soma = 0
+for i in range(5):
+    num = float(input("Número: "))
+    soma += num
+print("Soma:", soma)
+
+# 3 – Média de valores
+soma = 0
+for i in range(4):
+    num = float(input("Número: "))
+    soma += num
+print("Média:", soma / 4)
+
+# 4 – Tabuada
+n = int(input("Número: "))
+for i in range(1, 11):
+    print(f"{n} x {i} = {n*i}")
+
+# 5 – Contagem regressiva
+n = int(input("Número: "))
+for i in range(n, -1, -1):
+    print(i)
+
+# 6 – Contagem de pares
+n = int(input("Número: "))
+cont = 0
+for i in range(1, n + 1):
+    if i % 2 == 0:
+        cont += 1
+print("Pares:", cont)
+
+# 7 – Soma de pares
+n = int(input("Número: "))
+soma = 0
+for i in range(1, n + 1):
+    if i % 2 == 0:
+        soma += i
+print("Soma dos pares:", soma)
+
+# 8 – Validação simples
+num = int(input("Número: "))
+while num < 0:
+    num = int(input("Digite novamente: "))
+
+# 9 – Contador de letras (sem len)
+palavra = input("Palavra: ")
+cont = 0
+for _ in palavra:
+    cont += 1
+print("Quantidade de letras:", cont)
+
+# 10 – Menu repetitivo
+while True:
+    print("1 - Olá\n2 - Mostrar nome\n0 - Sair")
+    op = int(input("Opção: "))
+    
+    if op == 1:
+        print("Olá!")
+    elif op == 2:
+        nome = input("Nome: ")
+        print(nome)
+    elif op == 0:
+        break
+
+# 11 – Sistema de notas
+soma = 0
+cont = 0
+maior = -999
+menor = 999
+
+while True:
+    nota = float(input("Nota (-1 para sair): "))
+    if nota == -1:
+        break
+    
+    soma += nota
+    cont += 1
+    
+    if nota > maior:
+        maior = nota
+    if nota < menor:
+        menor = nota
+
+if cont > 0:
+    print("Média:", soma/cont)
+    print("Maior:", maior)
+    print("Menor:", menor)
+
+# 12 – Simulador de caixa
+total = 0
+
+while True:
+    nome = input("Produto (fim para sair): ")
+    if nome == "fim":
+        break
+    
+    preco = float(input("Preço: "))
+    total += preco
+
+print("Total da compra:", total)
+
+# 13 – Analisador de texto
+frase = input("Frase: ").lower()
+
+vogais = consoantes = espacos = 0
+
+for c in frase:
+    if c in "aeiou":
+        vogais += 1
+    elif c == " ":
+        espacos += 1
+    elif c.isalpha():
+        consoantes += 1
+
+print(vogais, consoantes, espacos)
+
+# 14 – Login com tentativas
+senha_correta = "1234"
+
+for i in range(3):
+    senha = input("Senha: ")
+    if senha == senha_correta:
+        print("Acesso permitido")
+        break
+else:
+    print("Acesso bloqueado")
+
+# 15 – Calculadora contínua
+while True:
+    print("\n1 +\n2 -\n3 *\n4 /\n0 sair")
+    op = int(input("Opção: "))
+    
+    if op == 0:
+        break
+    
+    a = float(input("A: "))
+    b = float(input("B: "))
+    
+    match op:
+        case 1:
+            print(a + b)
+        case 2:
+            print(a - b)
+        case 3:
+            print(a * b)
+        case 4:
+            print(a / b)

@@ -1,0 +1,66 @@
+# 1
+idade = 25
+print(idade)
+
+# 2
+altura = 1.75
+print(f"{altura:.2f}")
+
+# 3
+PI = 3.14159
+print(PI)
+
+# 4
+a, b = 10, 5
+print(a + b)
+
+# 5
+x, y = 2.5, 4.0
+print(x * y)
+
+# 6
+nome = "João"
+print(f"Bem-vindo, {nome}")
+
+# 7
+sexo = 'M'
+print(sexo)
+
+# 8
+preco = 10
+qtd = 3
+print(preco * qtd)
+
+# 9
+desconto = 0.1
+valor = 100
+print(valor - (valor * desconto))
+
+# 10
+n1, n2, n3 = 7, 8, 9
+print((n1 + n2 + n3) / 3)
+
+# 11
+salario = 2000
+desc = 200
+print(salario - desc)
+
+# 12
+base = 5
+altura = 10
+print(base * altura)
+
+# 13
+c = 25
+f = (c * 9/5) + 32
+print(f)
+
+# 14
+horas = 40
+valor_hora = 20
+print(horas * valor_hora)
+
+# 15
+dist = 100
+tempo = 2
+print(dist / tempo)

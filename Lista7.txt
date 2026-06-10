@@ -1,0 +1,94 @@
+#   Cálculo fatorial
+n = float(input('Digite um número: '))
+
+fatorial = 1
+
+for i in range(1, n +1):
+    fatorial *= i
+
+print(fatorial)
+
+#   Sequência de Fibinacci
+f = int(input('Digite a quantidade de termos: '))
+
+a, b = 0,# -*- coding: latin-1 -*-
+for t in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+
+#   Verificador de número primo
+p = int(input('Digite um número: '))
+
+primo = True
+
+if p < 2:
+    primo = False
+else:
+    for e in range(2, n):
+        if p % e == 0:
+            primo = False
+            break
+    
+if primo:
+    print('Primo')
+else:
+    print('Não primo')
+
+#   Soma dos dígitos de un número
+s = input('Digite um número: ')
+
+soma = 0
+
+for digito in s:
+    soma += int(digito)
+    
+print(soma)
+
+#   5A. Diagonal principal (32x32)
+for linha in range(32):
+    for coluna in range(32):
+        if linha == coluna:
+            print('*', end="")
+        else:
+            print(' ', end="")
+    print()
+
+#   5B. Diagonal secundária (32x32)
+for linha in range(32):
+    for coluna in range(32):
+        if linha + coluna == 31:
+            print('*', end="")
+        else:
+            print(' ', end="")
+    print()
+
+#   5C. X completo (32x32)
+for linha in range(32):
+    for coluna in range(32):
+        if linha == coluna or linha + coluna == 31:
+            print('*', end="")
+        else:
+            print(' ', end="")
+    print()
+
+#   5D. Quadrado (moldura)
+for linha in range(32):
+    for coluna in range(32):
+        if linha == 0 or linha == 31 or coluna == 0 or coluna == 31:
+            print('*', end="")
+        else:
+            print(' ', end="")
+    print()
+
+#   5E. Círculo (aproximado)
+centro = 16
+raio = 15
+for linha in range(32):
+    for coluna in range(32):
+        distancia = ((linha - centro) ** 2 + (coluna - centro) ** 2) ** 0.5
+        
+        if raio - 1 < distancia < raio + 1:
+            print('*', end="")
+        else:
+            print(' ', end="")
+    print()

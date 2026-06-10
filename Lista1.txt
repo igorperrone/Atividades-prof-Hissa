@@ -1,0 +1,51 @@
+# 1. Preparar café
+tem_cafe = input("Tem café disponível? (s/n): ")
+
+if tem_cafe == "s":
+    print("Ferver água")
+    print("Adicionar café")
+    print("Servir café")
+else:
+    print("Comprar café")
+
+# 2. Fazer sanduíche
+ingredientes = input("Possui todos os ingredientes? (s/n): ")
+
+if ingredientes == "s":
+    print("Montar sanduíche")
+else:
+    print("Comprar ingredientes")
+
+# 3. Escovar os dentes
+while True:
+    sujo = input("Os dentes estão sujos? (s/n): ")
+    if sujo == "s":
+        print("Escovando dentes...")
+    else:
+        print("Dentes limpos!")
+        break
+
+# 4. Ligar TV
+tv = input("TV está ligada? (s/n): ")
+
+if tv == "n":
+    print("Ligando TV...")
+
+canal = input("Canal desejado encontrado? (s/n): ")
+if canal == "s":
+    print("Assistindo TV")
+else:
+    print("Procurando canal...")
+
+# 5. Ovo frito
+oleo = input("Óleo está quente? (s/n): ")
+
+if oleo == "s":
+    print("Fritando ovo...")
+    ponto = input("Ovo está no ponto desejado? (s/n): ")
+    if ponto == "s":
+        print("Servir ovo")
+    else:
+        print("Deixar fritar mais")
+else:
+    print("Esperar óleo esquentar")

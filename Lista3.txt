@@ -1,0 +1,118 @@
+# 1
+n = int(input("Número: "))
+if n > 0:
+    print("Positivo")
+elif n < 0:
+    print("Negativo")
+else:
+    print("Zero")
+
+# 2
+a = int(input())
+b = int(input())
+if a > b:
+    print(a)
+elif b > a:
+    print(b)
+else:
+    print("Iguais")
+
+# 3
+n = int(input())
+print("Par" if n % 2 == 0 else "Ímpar")
+
+# 4
+nota = float(input())
+print("Aprovado" if nota >= 7 else "Reprovado")
+
+# 5
+a, b, c = int(input()), int(input()), int(input())
+print(max(a, b, c))
+
+# 6
+idade = int(input())
+if idade <= 12:
+    print("Criança")
+elif idade <= 17:
+    print("Adolescente")
+elif idade <= 59:
+    print("Adulto")
+else:
+    print("Idoso")
+
+# 7
+valor = float(input())
+if valor > 100:
+    valor *= 0.9
+print(valor)
+
+# 8
+senha = input()
+print("Acesso permitido" if senha == "python123" else "Senha incorreta")
+
+# 9
+sal = float(input())
+if sal < 2000:
+    bonus = sal * 0.2
+elif sal <= 5000:
+    bonus = sal * 0.1
+else:
+    bonus = sal * 0.05
+print(bonus, sal + bonus)
+
+# 10
+p1 = input()
+p2 = input()
+print("Iguais" if p1 == p2 else "Diferentes")
+
+# 11
+a = float(input())
+b = float(input())
+op = input()
+
+if op == "+":
+    print(a + b)
+elif op == "-":
+    print(a - b)
+elif op == "*":
+    print(a * b)
+elif op == "/":
+    print(a / b)
+
+# 12
+nome = input()
+idade = int(input())
+if idade >= 18:
+    print(f"{nome} é maior de idade")
+else:
+    print(f"{nome} é menor de idade")
+
+# 13
+nota = int(input())
+if nota >= 9:
+    print("Excelente")
+elif nota >= 7:
+    print("Bom")
+elif nota >= 5:
+    print("Regular")
+else:
+    print("Insuficiente")
+
+# 14
+valor = float(input())
+if valor >= 200:
+    frete = 0
+elif valor >= 100:
+    frete = 10
+else:
+    frete = 20
+print(valor + frete)
+
+# 15
+n = int(input())
+if 10 <= n <= 50:
+    print("Entre 10 e 50")
+elif n < 10:
+    print("Menor que 10")
+else:
+    print("Maior que 50")

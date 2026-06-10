@@ -1,0 +1,95 @@
+# 16
+op = int(input())
+match op:
+    case 1:
+        print("Olá")
+    case 2:
+        print("Bem-vindo")
+    case 3:
+        print("Python")
+    case _:
+        print("Opção inválida")
+
+# 17
+a = float(input())
+b = float(input())
+op = input()
+
+match op:
+    case "+":
+        print(a + b)
+    case "-":
+        print(a - b)
+    case "*":
+        print(a * b)
+    case "/":
+        print(a / b)
+
+# 18
+dia = int(input())
+match dia:
+    case 1: print("Domingo")
+    case 2: print("Segunda")
+    case 3: print("Terça")
+    case 4: print("Quarta")
+    case 5: print("Quinta")
+    case 6: print("Sexta")
+    case 7: print("Sábado")
+
+# 19
+op = int(input())
+match op:
+    case 1:
+        print("Água - R$4")
+    case 2:
+        print("Refrigerante - R$8")
+    case 3:
+        print("Suco - R$10")
+    case 4:
+        print("Café - R$5")
+
+# 20
+letra = input().lower()
+match letra:
+    case "a" | "e" | "i" | "o" | "u":
+        print("Vogal")
+    case _:
+        print("Consoante")
+
+# 21
+cor = int(input())
+match cor:
+    case 1:
+        print("Vermelho - Quente")
+    case 2:
+        print("Azul - Fria")
+    case 3:
+        print("Verde - Fria")
+    case 4:
+        print("Amarelo - Quente")
+
+# 22
+temp = float(input())
+tipo = input().upper()
+
+match tipo:
+    case "C":
+        print((temp * 9/5) + 32)
+    case "F":
+        print((temp - 32) * 5/9)
+    case "K":
+        print(temp - 273.15)
+
+# 23
+nota = input().upper()
+match nota:
+    case "A":
+        print("Excelente")
+    case "B":
+        print("Bom")
+    case "C":
+        print("Regular")
+    case "D":
+        print("Ruim")
+    case "F":
+        print("Reprovado")
